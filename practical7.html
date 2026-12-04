@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Chitkara University</h1>
+    <h2>Student Registration Form</h2>
+
+    <p>Welcome to the student registration portal of Chitkara University.</p>
+    <p>Please fill in the form carefully. All required fields must be completed.</p>
+
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            Full Name:
+            <input type="text" name="name" required
+            minlength="3" maxlength="30"
+            pattern="[A-Za-z ]+"
+            title="Enter 3-30 letters and spaces only">
+            <br><br>
+
+            Email:
+            <input type="email" name="email" required>
+            <br><br>
+
+            Password:
+            <input type="password" name="password" required
+            minlength="8" maxlength="20"
+            pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,20}"
+            title="Use uppercase, lowercase and at least one number">
+            <br><br>
+
+            Age:
+            <input type="number" name="age" min="17" max="30" required>
+            <br><br>
+
+            Mobile Number:
+            <input type="tel" name="mobile" required
+            pattern="[0-9]{10}"
+            minlength="10" maxlength="10"
+            title="Enter exactly 10 digits">
+            <br><br>
+
+            Date of Birth:
+            <input type="date" name="dob"
+            min="1990-01-01" max="2010-12-31" required>
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            Course:
+            <select name="course" required>
+                <option value="">Select Course</option>
+                <option value="BCA">BCA</option>
+                <option value="BTech">B.Tech</option>
+                <option value="BBA">BBA</option>
+                <option value="BSc">B.Sc</option>
+                <option value="MCA">MCA</option>
+            </select>
+            <br><br>
+
+            12th Marks (%):
+            <input type="number" name="marks"
+            min="0" max="100" step="0.01" required>
+            <br><br>
+
+            Previous School Name:
+            <input type="text" name="school" required
+            minlength="2" maxlength="50">
+            <br><br>
+
+            Academic Year:
+            <select name="year" required>
+                <option value="">Select Year</option>
+                <option value="2026">2026-2027</option>
+                <option value="2027">2027-2028</option>
+            </select>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            Hobbies:
+            <input type="checkbox" name="hobby" value="Sports"> Sports
+            <input type="checkbox" name="hobby" value="Music"> Music
+            <input type="checkbox" name="hobby" value="Reading"> Reading
+            <br><br>
+
+            Address:
+            <br>
+            <textarea name="address" rows="4" cols="30"
+            minlength="10" maxlength="100" required></textarea>
+            <br><br>
+
+            Upload Documents:
+            <input type="file" name="documents"
+            accept=".pdf,.jpg,.jpeg,.png">
+            <br><br>
+
+            <input type="checkbox" name="declaration" required>
+            I confirm that the information provided is correct.
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+    <h3>Registration Guidelines</h3>
+    <ul>
+        <li>Enter your correct personal details.</li>
+        <li>Use a valid email address.</li>
+        <li>Create a password with uppercase, lowercase and numbers.</li>
+        <li>Enter a 10-digit mobile number.</li>
+        <li>Check all information before submitting the form.</li>
+    </ul>
+
+    <p>For assistance, contact the university admission office.</p>
+
+    <hr>
+    <p>&copy; 2026 Chitkara University. All rights reserved.</p>
+
+</body>
+</html>

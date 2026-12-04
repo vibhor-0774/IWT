@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: white;
+        }
+        h2 {
+            color: #1a5276;
+        }
+        /* Class Selector */
+        .header {
+            background-color: #1a5276;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        .profile {
+            background-color: white;
+            width: 70%;
+            margin: 25px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        .highlight {
+            color: green;
+            font-weight: bold;
+        }
+        /* ID Selector */
+        #student-name {
+            color: blue;
+            text-align: center;
+        }
+        #career {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+        /* Attribute Selector */
+        input[type="email"] {
+            padding: 10px;
+            border: 2px solid blue;
+            border-radius: 5px;
+        }
+        a[target="_blank"] {
+            color: purple;
+        }
+        /* Combined Selector */
+        .profile p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        .profile h2 {
+            border-bottom: 1px solid gray;
+            padding-bottom: 5px;
+        }
+        /* Specificity Demonstration */
+        p {
+            color: gray;
+        }
+        p.highlight {
+            color: orange;
+        }
+        #special {
+            color: red;
+        }
+        /* Inheritance */
+        .about {
+            color: #555;
+        }
+        /* Button Styling */
+        button {
+            background-color: #1a5276;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #2874a6;
+        }
+         /* Footer */
+        .footer {
+            text-align: center;
+            background-color: #1a5276;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>My Student Profile</h1>
+    </div>
+    <div class="profile">
+        <h2 id="student-name">Arpit Sharma</h2>
+        <h2>About Me</h2>
+        <div class="about">
+            <p>
+                I am a B.Tech student at Chitkara University.
+                I enjoy learning programming and new technologies.
+            </p>
+        </div>
+        <h2>My Education</h2>
+        <p>Course: B.Tech in Computer Science</p>
+        <p>University: Chitkara University</p>
+        <p>Year: First Year</p>
+        <h2>My Skills</h2>
+        <p class="highlight">HTML, CSS and C Programming</p>
+        <h2>Career Goal</h2>
+        <p id="career">
+            My goal is to become a Cloud Engineer.
+        </p>
+        <h2>Specificity Example</h2>
+        <p class="highlight" id="special">
+            This text will appear in red.
+        </p>
+        <h2>Contact Information</h2>
+        <form>
+            <label for="email">Email Address:</label><br><br>
+            <input type="email" id="email"
+                   placeholder="Enter your email">
+            <br><br>
+            <button type="submit">Submit</button>
+        </form>
+        <p>
+            Visit:
+            <a href="https://www.chitkara.edu.in/"
+               target="_blank">
+                Chitkara University
+            </a>
+        </p>
+    </div>
+    <div class="footer">
+        <p>Student Profile Webpage</p>
+    </div>
+</body>
+</html>
