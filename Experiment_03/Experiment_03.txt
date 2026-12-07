@@ -1,0 +1,14 @@
+EXPERIMENT 03
+
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>
+
+SOURCE FILE
+index.html
+
+HOW TO RUN
+1. Open this experiment folder in Visual Studio Code.
+2. Open index.html in a browser (or use the Live Server extension).
+3. For experiments using external media, keep an internet connection available.
+
+NOTES
+The HTML source is provided separately in index.html. CSS used inside a style element or style attribute is kept in the HTML file.
